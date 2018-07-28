@@ -1,3 +1,15 @@
+- professional footballer
+https://ertheo.com/blog/en/sacrifices-professional-football-player/
+https://ertheo.com/blog/en/high-performance-football-academy/
+https://www.ertheo.com/blog/en/becoming-professional-footballer/#chances
+
+https://ertheo.com/blog/en/parental-effect-child-professional-football-player/
+
+- nike usa december 2018
+https://www.nike.com/us/en_us/c/training/nike-training-club/philosophy
+https://nike.com/us/en_us/c/training/nike-training-club/master-trainers
+https://bodybuilding.com/content/sport-specific-conditioning-for-soccer-train-like-a-pro.html
+
 - wayne rooney
 https://telegraph.co.uk/sport/football/teams/manchester-united/8112316/Manchester-United-striker-Wayne-Rooney-sent-to-USA-for-change-of-scenery.html
 
